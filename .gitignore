@@ -12,7 +12,7 @@ dist/
 build/
 
 # Data (too large for git)
-data/sample_papers/*.pdf
+data/*.pdf
 data/syllabus/*.pdf
 models/weights/
 
